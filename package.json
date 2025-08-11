@@ -1,0 +1,29 @@
+{
+  "name": "interactive-card-details-form",
+  "version": "1.0.0",
+  "description": "Interactive card details form - Frontend Mentor Challenge",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx live-server .",
+    "build": "echo 'No build step required for static site'",
+    "deploy": "echo 'Deploy to Netlify or GitHub Pages'"
+  },
+  "keywords": [
+    "frontend-mentor",
+    "html",
+    "css",
+    "javascript",
+    "interactive-form",
+    "card-details"
+  ],
+  "author": "Abdulazeez Ghaniyah",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/interactive-card-details-form.git"
+  },
+  "homepage": "https://yourusername.github.io/interactive-card-details-form",
+  "devDependencies": {},
+  "dependencies": {}
+}
